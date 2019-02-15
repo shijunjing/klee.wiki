@@ -1,15 +1,22 @@
 Try to run the edk2 module on the symdrive and testing with the "symbolic device"
 "http://research.cs.wisc.edu/sonar/projects/symdrive/downloads.shtml":http://research.cs.wisc.edu/sonar/projects/symdrive/downloads.shtml
 
-* 20190214
-
 Setup symdrive
-Try to follow the above link steps to setup the symdrive environment. The symdrive needs setup on old ubuntu-11.10-desktop-amd64.iso, and I have to try to install it on a hypervisor, e.g. Vmware Player. But unfortunately, the Vmware can neither run on my win10 laptop with Hyper-V and Credential Guard enabled(need refer the IT special article to disable them):
+
+* 20190214
+1. Try to follow the above link steps to setup the symdrive environment. The symdrive needs setup on old ubuntu-11.10-desktop-amd64.iso, and I have to try to install it on a hypervisor, e.g. Vmware Player. But unfortunately, the Vmware can neither run on my win10 laptop with Hyper-V and Credential Guard enabled(need refer the IT special article to disable them):
 !https://github.com/shijunjing/WikiDoc/blob/master/Symdrive/VmwareCannotRunWithHyper-V%26CredentialGuard.jpg!
 nor in my win10 VM:
 !https://github.com/shijunjing/WikiDoc/blob/master/Symdrive/VmwareCannotRunOnVM.jpg!
 
 Have to install the Vmware player in my NUC Linux machine.
+
+2. ubuntu 11.10 oneiric is not formally supported and cannot apt update and apt install pkgs
+Solved by update apt sources.list as below article:
+"https://superuser.com/questions/301432/installing-software-on-an-old-ubuntu-version-thats-no-longer-supported-2009-ja":https://superuser.com/questions/301432/installing-software-on-an-old-ubuntu-version-thats-no-longer-supported-2009-ja
+
+"http://old-releases.ubuntu.com/ubuntu/":http://old-releases.ubuntu.com/ubuntu/
+Old-releases includes everything that isn't officially supported anymore. Just replace us.archive and security with old-releases in /etc/apt/sources.list and you should be good to go!
 
 20190215* 
 
