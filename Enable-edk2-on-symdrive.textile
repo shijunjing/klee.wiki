@@ -1,8 +1,17 @@
 Try to run the edk2 module on the symdrive and testing with the "symbolic device"
 "http://research.cs.wisc.edu/sonar/projects/symdrive/downloads.shtml":http://research.cs.wisc.edu/sonar/projects/symdrive/downloads.shtml
 
+* 20190214
+
 Setup symdrive
 Try to follow the above link steps to setup the symdrive environment. The symdrive needs setup on old ubuntu-11.10-desktop-amd64.iso, and I have to try to install it on a hypervisor, e.g. Vmware Player. But unfortunately, the Vmware can neither run on my win10 laptop with Hyper-V and Credential Guard enabled(need refer the IT special article to disable them):
 !https://github.com/shijunjing/WikiDoc/blob/master/Symdrive/VmwareCannotRunWithHyper-V%26CredentialGuard.jpg!
 nor in my win10 VM:
 !https://github.com/shijunjing/WikiDoc/blob/master/Symdrive/VmwareCannotRunOnVM.jpg!
+
+Have to install the Vmware player in my NUC Linux machine.
+
+20190215* 
+
+1. The ubuntu 11.10 git version is too old (1.7.5.4) and cannot clone the project in github. Need upgrade to 1.7.10 or later.
+"https://help.github.com/articles/https-cloning-errors/":https://help.github.com/articles/https-cloning-errors/
